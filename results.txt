@@ -1,0 +1,3 @@
+held-out people accuracy: 184/199 = 0.925
+rows true, cols predicted [standing, walking]
+[[97, 3], [12, 87]]
